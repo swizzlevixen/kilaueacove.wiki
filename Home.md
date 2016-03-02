@@ -5,8 +5,9 @@ Documenting the decor and electronics improvements to the basement screening roo
 - Furniture
 - Riser
 - A/V Rack
-- Projection
+- [Projection](Projection)
 
 ## Tiki Nook
 
 - Furniture
+- Lights & Effects
