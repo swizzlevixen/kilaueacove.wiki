@@ -18,4 +18,4 @@
 
 [The Speaker Company](http://thespeakercompany.blogspot.com) is now defunct, but was an internet-only sales experiment between 2007–2010 by Marantz.
 
-2016-02 - Currently auditioning [B&W DM220](http://www.gramophone.co.uk/editorial/review-bw-dm110-and-dm220-loudspeakers) speakers for L & R. Might be some bad caps, though, since I've heard some crackle.
+2016-02 - Currently auditioning a pair of used (Craigslist) [B&W DM220](http://www.gramophone.co.uk/editorial/review-bw-dm110-and-dm220-loudspeakers) speakers for L & R. Might be some bad caps, though, since I've heard some crackle.
