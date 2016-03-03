@@ -3,7 +3,7 @@ Documenting the decor and electronics improvements to the basement screening roo
 ## Lava Lounge
 
 - Furniture
-- Riser
+- [Riser](Riser)
 - [A/V Rack](Rack)
 - [Projection](Projection)
 
