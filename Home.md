@@ -2,12 +2,12 @@ Documenting the decor and electronics improvements to the basement screening roo
 
 ## Lava Lounge
 
-- Furniture
-- [Riser](Riser)
-- [A/V Rack](Rack)
 - [Projection](Projection)
+- [A/V Rack](Rack)
+- [Riser](Riser)
+- Furniture
 
 ## Tiki Nook
 
+- [Volcano Show](Volcano Show): Lights & Effects
 - Furniture
-- Lights & Effects
