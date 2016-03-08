@@ -6,13 +6,17 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 - Neopixels
 - WS2801 Pixels (I'm calling these PaleoPixels)
 
-## Setup
+## Raspberry Pi Setup
 
 - Install Raspbian:
-    - If you can plug in an HDMI display, Installing with [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md) might be easiest.
+    - If you can plug in an HDMI display, Installing with [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md) might be easiest. This is what I used.
     - Or, install a Raspbian image directly: [INSTALLING OPERATING SYSTEM IMAGES ON MAC OS](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
+- Use the [Adafruit Respberry Pi Finder](https://learn.adafruit.com/the-adafruit-raspberry-pi-finder/overview) to connect to the headless Pi over the network and set up the bootstrap process.
 - **A bunch of other stuff.**
-- 2016-03-06 - Distributing power along one side of the nook shelves, so that we get better voltage and truer colors to more pixels
-    - I don't really think this is working. According to [Adafruit "Powering NeoPixels"](https://learn.adafruit.com/adafruit-neopixel-uberguide/power), I need 60 / pixel for max brightness on 294 pixels, which is ~18A. My current power supply is only 10A -- fine for most color work, but for bright white, it's not gonna work. (HAHAHA and my mains circuit is only 15A, so obviously this will work perfectly.)
 - Installing OpenCV on the Raspberry Pi
     - [How to install OpenCV 3 on Raspbian Jessie](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
+
+## Wiring and Hardware
+
+- 2016-03-06 - Distributing power along one side of the nook shelves, so that we get better voltage and truer colors to more pixels
+    - I don't really think this is working. According to [Adafruit "Powering NeoPixels"](https://learn.adafruit.com/adafruit-neopixel-uberguide/power), I need 60 / pixel for max brightness on 294 pixels, which is ~18A. My current power supply is only 10A -- fine for most color work, but for bright white, it's not gonna work. (HAHAHA and my mains circuit is only 15A, so obviously this will work perfectly.)
