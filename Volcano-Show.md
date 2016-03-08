@@ -5,7 +5,7 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 - [Raspberry Pi 2 Model B V1.1](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 - Adafruit [NeoPixel Digital RGB LED Strip - Black 60 LED](https://www.adafruit.com/products/1461)
     - 4.066 meters, 244 LEDs total
-    - Cut in five strips of 41px + one strip of 39 *(because I killed two pixels when first soldering them),* each on a top or bottom of the shelf
+    - Cut in five strips of 41px + one strip of 39 *(because I killed two pixels when first soldering them),* each on a top or bottom of a shelf
 - Adafruit [12mm Diffused Thin Digital RGB LED Pixels (Strand of 25) - WS2801](https://www.adafruit.com/products/322)
     - (2) strands, 50 LEDs total
     - I'm calling these [PaleoPixels](https://github.com/bobtiki/Lava-Lounge/blob/master/tikinook/paleopixel.py)
