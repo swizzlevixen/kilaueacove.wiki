@@ -15,6 +15,7 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 - **A bunch of other stuff.**
 - Installing OpenCV on the Raspberry Pi
     - [How to install OpenCV 3 on Raspbian Jessie](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
+    - *2016-03-08 - I realize I had installed a bunch of software on the Pi that was unneeded, and the OpenCV compile was failing, so I'm wiping it and starting from scratch. I am cleaning up the above steps as I go.*
 
 ## Wiring and Hardware
 
