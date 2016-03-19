@@ -27,6 +27,7 @@ $ cd .config
 $ mkdir autostart
 $ cd autostart
 $ nano tightvnc.desktop
+```
 
 In nano, type the contents of the file:
 
