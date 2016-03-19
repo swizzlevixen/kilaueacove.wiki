@@ -26,8 +26,33 @@ This is all very much a WIP. I need to go back and document stuff I've already d
     - When NOOBS boots, check the box for Raspbian, and click Install. Confirm you want to overwrite the SD card.
         - *Note: The full Raspbian install probably contains a lot of unnecessary stuff, but I haven't whittled down to exactly what I need for the Tiki Nook. Still, should be OK.*
     - Go get a cup of coffee while Raspbian installs.
+    - Click OK when done; the Pi will reboot.
     - ***more to come***
 - Use the [Adafruit Respberry Pi Finder](https://learn.adafruit.com/the-adafruit-raspberry-pi-finder/overview) to connect to the headless Pi over the network and set up the bootstrap process.
+    - Launch PiFinder.app (I'm on OS X)
+    - Click **Find My Pi!**
+    - Once it finds the Pi, change the Hostname (I use `tikinook`) and enter the Wi-fi SSID and password, and click **Bootstrap!**
+    - As far as I can tell, PiFinder's Bootstrap did not change the hostname (the Pi remains at raspberrypi.local), and I'm not sure about the Wi-fi either. the other bootstrap stuff seemed to work though? its hard to tell, since the bootstrap terminal window disappears as soon as it finishes, so I cant see if there are any error messages.
+- On the Pi itself:
+    - Menu > Preferences > Raspberry Pi Configuration
+    - Change the password to something other than the default `raspberry`
+    - Change the Hostname here to `tikinook`, because the PiFinder method didn't stick.
+    - Interfaces > SPI > Enabled
+    - Localization > Locale > Country > US
+    - Timezone > Areas: US, Location: Pacific
+    - Click **OK** and when it asks you to reboot, say **Yes**
+- Set up reserved LAN IP address
+    - Find the Wi-fi MAC address of the RPi by running `ifconfig wlan0`. The MAC address is remorted as `HWaddr`.
+    - In AirPort Utility, click on the AirPort and then click **Edit**. Click on the **Network** tab, and under **DHCP Reservations**, click the `＋`.
+        - Description: Tiki Nook
+        - Reserve Address By: MAC Address
+        - MAC Address: `ab:cd:ef:01:23:45` (the address from `wlan0`)
+        - IPv4 Address: 192.168.10.14 (or whatever IP address you'd like it to have)
+    - This way, every time your RPi connects to the LAN, the AirPort will give it the same IP address.
+- Install VNC
+    - Not strictly necessary, but I like being able to see the desktop sometimes.
+    - [Adafruit's Raspberry Pi Lesson 7. Remote Control with VNC](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-7-remote-control-with-vnc/overview)
+    - Here is a local copy of commands that I ran, condensed from above: [VNC and File Sharing](VNC and File Sharing)
 - **A bunch of other stuff.**
 
 ### Other Libraries
