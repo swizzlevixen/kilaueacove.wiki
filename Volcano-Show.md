@@ -49,6 +49,14 @@ This is all very much a WIP. I need to go back and document stuff I've already d
         - MAC Address: `ab:cd:ef:01:23:45` (the address from `wlan0`)
         - IPv4 Address: 192.168.10.14 (or whatever IP address you'd like it to have)
     - This way, every time your RPi connects to the LAN, the AirPort will give it the same IP address.
+- Set up port forwarding for `ssh`
+    - In AirPort Utility, click on the AirPort and then click **Edit**. Click on the **Network** tab, and under **Port Settings**, click the `＋`.
+        - Firewall Entry Type: IPv4 Port Mapping
+        - Description: Tiki Nook SSH
+        - Public TCP Ports: 8123 (or whatever port you prefer)
+        - Private IP Address: 192.168.10.14 (the IP address for your RPi)
+        - Private TCP Ports: 22
+    - Then you can connect from the outside by using `ssh -p 8123 pi@64.45.128.32` (or whatever your WAN-facing IP address is)
 - Install VNC
     - Not strictly necessary, but I like being able to see the desktop sometimes.
     - [Adafruit's Raspberry Pi Lesson 7. Remote Control with VNC](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-7-remote-control-with-vnc/overview)
