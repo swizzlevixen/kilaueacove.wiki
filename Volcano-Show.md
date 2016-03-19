@@ -52,7 +52,7 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 - Install VNC
     - Not strictly necessary, but I like being able to see the desktop sometimes.
     - [Adafruit's Raspberry Pi Lesson 7. Remote Control with VNC](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-7-remote-control-with-vnc/overview)
-    - Here is a local copy of commands that I ran, condensed from above: [VNC and File Sharing](VNC and File Sharing)
+    - Here is a local copy of commands that I ran, condensed from above: [VNC and File Sharing](VNC-and-File-Sharing)
 - **A bunch of other stuff.**
 
 ### Other Libraries
