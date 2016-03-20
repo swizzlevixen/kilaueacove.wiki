@@ -62,14 +62,13 @@ This is all very much a WIP. I need to go back and document stuff I've already d
     - Not strictly necessary, but I like being able to see the desktop sometimes.
     - [Adafruit's Raspberry Pi Lesson 7. Remote Control with VNC](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-7-remote-control-with-vnc/overview)
     - Here is a local copy of commands that I ran, condensed from above: [VNC and File Sharing](VNC-and-File-Sharing)
-- **A bunch of other stuff.**
 
 ### Other Libraries
 
 - Installing OpenCV on the Raspberry Pi
     - [How to install OpenCV 3 on Raspbian Jessie](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
     - Here's my local copy of commands that I ran to install OpenCV 3.1.0, as there was an update since those instructions were written: [Installing OpenCV 3.1.0](Installing-OpenCV-3.1.0)
-- [Installing the rpi_ws281x Library for NeoPixels](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) — **TODO**
+- [Installing the rpi_ws281x Library for NeoPixels](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) — **TODO as of 2016-03-20**
 - *2016-03-08 - I realize I had installed a bunch of software on the Pi that was unneeded, and the OpenCV compile was failing, so I'm wiping it and starting from scratch. I am cleaning up the above steps as I go.*
 
 ## Wiring and Hardware
