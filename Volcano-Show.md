@@ -42,7 +42,7 @@ This is all very much a WIP. I need to go back and document stuff I've already d
     - Timezone > Areas: US, Location: Pacific
     - Click **OK** and when it asks you to reboot, say **Yes**
 - Set up reserved LAN IP address
-    - Find the Wi-fi MAC address of the RPi by running `ifconfig wlan0`. The MAC address is remorted as `HWaddr`.
+    - Find the Wi-fi MAC address of the RPi by running `ifconfig wlan0`. The MAC address is reported as `HWaddr`.
     - In AirPort Utility, click on the AirPort and then click **Edit**. Click on the **Network** tab, and under **DHCP Reservations**, click the `＋`.
         - Description: Tiki Nook
         - Reserve Address By: MAC Address
@@ -50,11 +50,12 @@ This is all very much a WIP. I need to go back and document stuff I've already d
         - IPv4 Address: 192.168.10.14 (or whatever IP address you'd like it to have)
     - This way, every time your RPi connects to the LAN, the AirPort will give it the same IP address.
 - Set up port forwarding for `ssh`
+    - Not necessary, but I like to be able to get to `ssh` from outside of my home network.
     - In AirPort Utility, click on the AirPort and then click **Edit**. Click on the **Network** tab, and under **Port Settings**, click the `＋`.
         - Firewall Entry Type: IPv4 Port Mapping
         - Description: Tiki Nook SSH
         - Public TCP Ports: 8123 (or whatever port you prefer)
-        - Private IP Address: 192.168.10.14 (the IP address for your RPi)
+        - Private IP Address: 192.168.10.14 (the reserved IP address for your RPi)
         - Private TCP Ports: 22
     - Then you can connect from the outside by using `ssh -p 8123 pi@64.45.128.32` (or whatever your WAN-facing IP address is)
 - Install VNC
@@ -67,6 +68,7 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 
 - Installing OpenCV on the Raspberry Pi
     - [How to install OpenCV 3 on Raspbian Jessie](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
+    - Here's my local copy of commands that I ran to install OpenCV 3.1.0, as there was an update since those instructions were written: [Installing OpenCV 3.1.0](Installing OpenCV 3.1.0)
     - *2016-03-08 - I realize I had installed a bunch of software on the Pi that was unneeded, and the OpenCV compile was failing, so I'm wiping it and starting from scratch. I am cleaning up the above steps as I go.*
 
 ## Wiring and Hardware
