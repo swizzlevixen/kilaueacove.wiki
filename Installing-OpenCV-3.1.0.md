@@ -1,4 +1,4 @@
-*Instructions based on [PyImageSearch's great instructions](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/), updated for OpenCV 3.1.0 and my particular `virtualenv` name. We're using Python 2.7, because I'm not sure if some of the libraries I want to use for the Volcano project are ported to Python 3.*
+*Instructions based on [PyImageSearch's great instructions](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/), updated for OpenCV 3.1.0 and dropping the use of `virtualenv`, because (1) the Raspberry Pi is single-purpose, and (2) the rpi_ws281x library doesn't seem to play nice with it. I’m using Python 2.7, because I'm not sure if some of the libraries I want to use for the Volcano project are ported to Python 3.*
 
 ## Install Dependencies
 
@@ -28,64 +28,36 @@ $ unzip opencv_contrib.zip
 
 ## Set up Python
 
-This first bit won't be necessary if you ran the Adafruit bootstrapper, since that already installs `pip`:
+This bit may not be necessary if you ran the Adafruit bootstrapper, since that already installs `pip`:
 
 ```
 $ wget https://bootstrap.pypa.io/get-pip.py
 $ sudo python get-pip.py
 ```
 
-Then get `virtualenv` installed:
+## Install numpy
+
+May be already installed; if so, it will tell you instead of re-installing.
 
 ```
-$ sudo pip install virtualenv virtualenvwrapper
-$ sudo rm -rf ~/.cache/pip
-$ sudo nano ~/.profile
-```
-
-Add these lines to the bottom of `~/.profile`:
-
-```
-# virtualenv and virtualenvwrapper
-export WORKON_HOME=$HOME/.virtualenvs
-source /usr/local/bin/virtualenvwrapper.sh
-```
-
-Then reload `.profile` and make our `virtualenv`:
-
-```
-$ source ~/.profile
-$ mkvirtualenv tikinook
-```
-
-Not right now, but when you reboot your RPi, you may need to erload profile, and you will need to re-activate your virtual environment:
-
-```
-$ source ~/.profile
-$ workon tikinook
-```
-
-Now:
-
-```
-(tikinook)$ pip install numpy
+$ pip install numpy
 ```
 
 ## Compile and install OpenCV
 
 ```
-(tikinook)$ cd ~/opencv-3.1.0/
-(tikinook)$ mkdir build
-(tikinook)$ cd build
-(tikinook)$ cmake -D CMAKE_BUILD_TYPE=RELEASE \
+$ cd ~/opencv-3.1.0/
+$ mkdir build
+$ cd build
+$ cmake -D CMAKE_BUILD_TYPE=RELEASE \
     -D CMAKE_INSTALL_PREFIX=/usr/local \
     -D INSTALL_C_EXAMPLES=OFF \
     -D INSTALL_PYTHON_EXAMPLES=ON \
     -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib-3.1.0/modules \
     -D BUILD_EXAMPLES=ON ..
-(tikinook)$ make -j4
-(tikinook)$ sudo make install
-(tikinook)$ sudo ldconfig
+$ make -j4
+$ sudo make install
+$ sudo ldconfig
 ```
 
 ## Finishing the install
@@ -93,7 +65,7 @@ Now:
 Check to make sure OpenCV is installed.
 
 ```
-(tikinook)$ ls -l /usr/local/lib/python2.7/site-packages/
+$ ls -l /usr/local/lib/python2.7/site-packages/
 ```
 
 You should see:
@@ -101,13 +73,6 @@ You should see:
 ```
 total 1636
 -rw-r--r-- 1 root staff 1675144 Oct 17 15:25 cv2.so
-```
-
-Symlink the OpenCV bindings into our `tikinook` virtual environment:
-
-```
-(tikinook)$ cd ~/.virtualenvs/tikinook/lib/python2.7/site-packages/
-(tikinook)$ ln -s /usr/local/lib/python2.7/site-packages/cv2.so cv2.so
 ```
 
 ## Verifying your OpenCV install

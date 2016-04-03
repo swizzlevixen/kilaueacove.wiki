@@ -68,11 +68,8 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 - Installing OpenCV on the Raspberry Pi
     - [How to install OpenCV 3 on Raspbian Jessie](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
     - Here's my local copy of commands that I ran to install OpenCV 3.1.0, as there was an update since those instructions were written: [Installing OpenCV 3.1.0](Installing-OpenCV-3.1.0)
-- [Installing the rpi_ws281x Library for NeoPixels](https://learn.adafruit.com/neopixels-on-raspberry-pi/software) — Remember to do this after `workon tikinook`
-    - **NOTE:** Under the virtualenv, I had much better luck just running `pip install rpi_ws281x` instead
-    - Also had to run `pip install rpi.gpio` inside the environment
-    - And then the memory writing stuff for the C part of the rpi_ws281x fails because I am no longer the super user. So… I guess I'll have to reinstall OpenCV as root? Grrrrr.
-- *2016-04-02 — more to come*
+- [Installing the rpi_ws281x Library for NeoPixels](https://learn.adafruit.com/neopixels-on-raspberry-pi/software)
+- *2016-04-03 — more to come*
 
 ## Wiring and Hardware
 
