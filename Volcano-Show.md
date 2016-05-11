@@ -2,7 +2,7 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 
 ## Parts
 
-- [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) (Originally [Raspberry Pi 2 Model B V1.1](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/), but upgraded as of 2016-05-10, to see if it improves my animation frame rates.)
+- [Raspberry Pi 3 Model B V1.2](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) (Originally [Raspberry Pi 2 Model B V1.1](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/), but upgraded on 2016-05-10, to see if it improves my animation frame rates.)
 - Adafruit [NeoPixel Digital RGB LED Strip - Black 60 LED](https://www.adafruit.com/products/1461)
     - 4.066 meters, 244 LEDs total
     - Cut in five strips of 41px + one strip of 39 *(because I killed two pixels when first soldering them),* each on a top or bottom of a shelf
