@@ -27,7 +27,6 @@ This is all very much a WIP. I need to go back and document stuff I've already d
         - *Note: The full Raspbian install probably contains a lot of unnecessary stuff, but I haven't whittled down to exactly what I need for the Tiki Nook. Still, should be OK.*
     - Go get a cup of coffee while Raspbian installs.
     - Click OK when done; the Pi will reboot.
-    - ***more to come***
 - Use the [Adafruit Respberry Pi Finder](https://learn.adafruit.com/the-adafruit-raspberry-pi-finder/overview) to connect to the headless Pi over the network and set up the bootstrap process.
     - Launch PiFinder.app (I'm on OS X)
     - Click **Find My Pi!**
