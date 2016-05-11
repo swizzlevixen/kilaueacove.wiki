@@ -2,7 +2,7 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 
 ## Parts
 
-- [Raspberry Pi 2 Model B V1.1](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+- [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) (Was originally [Raspberry Pi 2 Model B V1.1](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)), but upgraded as of 2016-05-10, mainly to see if it improves my animation frame rates.)
 - Adafruit [NeoPixel Digital RGB LED Strip - Black 60 LED](https://www.adafruit.com/products/1461)
     - 4.066 meters, 244 LEDs total
     - Cut in five strips of 41px + one strip of 39 *(because I killed two pixels when first soldering them),* each on a top or bottom of a shelf
@@ -18,10 +18,10 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 
 - Install Raspbian:
     - Installing with [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md)
-    - Download the [NOOBS Installer](https://www.raspberrypi.org/downloads/noobs/). I used V1.8.0, released 2016-02-29.
+    - Download the [NOOBS Installer](https://www.raspberrypi.org/downloads/noobs/). I used V1.9.0, released 2016-03-18.
     - Unzip the NOOBS package.
     - Download and use [SD Formatter](https://www.sdcard.org/downloads/formatter_4/) to format the SD card as FAT. I named it `TIKINOOK`.
-    - Copy all files from the `NOOBS_v1_8_0` folder into the root of the SD card.
+    - Copy all files from the `NOOBS_v1_9_0` folder into the root of the SD card.
     - Eject the SD card and insert in the Raspberry Pi. Hook up the Pi to Ethernet, an HDMI display, and a USB keyboard and mouse, then connect the Micro USB power.
     - When NOOBS boots, check the box for Raspbian, and click Install. Confirm you want to overwrite the SD card.
         - *Note: The full Raspbian install probably contains a lot of unnecessary stuff, but I haven't whittled down to exactly what I need for the Tiki Nook. Still, should be OK.*
