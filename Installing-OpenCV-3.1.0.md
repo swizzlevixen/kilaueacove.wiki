@@ -60,28 +60,11 @@ $ sudo make install
 $ sudo ldconfig
 ```
 
-## Finishing the install
-
-Check to make sure OpenCV is installed.
-
-```
-$ ls -l /usr/local/lib/python2.7/site-packages/
-```
-
-You should see:
-
-```
-total 1636
--rw-r--r-- 1 root staff 1675144 Oct 17 15:25 cv2.so
-```
-
 ## Verifying your OpenCV install
 
 ```
-$ workon tikinook
-(tikinook)$ python
+$ sudo python
 >>> import cv2
 >>> cv2.__version__
 '3.1.0'
 ```
-
