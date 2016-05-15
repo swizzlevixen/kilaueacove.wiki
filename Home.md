@@ -5,7 +5,7 @@ Documenting the decor and electronics improvements to the basement screening roo
 ## Tiki Nook
 
 - [Volcano Show](Volcano Show): Lights & Effects
-- Furniture
+- [Furniture](Tiki Nook Furniture)
 
 ## Screening Room
 
