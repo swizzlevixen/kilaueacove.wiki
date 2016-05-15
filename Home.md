@@ -1,13 +1,19 @@
+# Kilauea Cove - Wiki Home
+
 Documenting the decor and electronics improvements to the basement screening room and bar prep areas.
 
-## Lava Lounge
+## Tiki Nook
+
+- [Volcano Show](Volcano Show): Lights & Effects
+- Furniture
+
+## Screening Room
 
 - [Projection](Projection)
 - [A/V Rack](Rack)
 - [Riser](Riser)
 - Furniture
 
-## Tiki Nook
+## Decor
 
-- [Volcano Show](Volcano Show): Lights & Effects
-- Furniture
+- [Making a Tiki Mug](Making a Tiki Mug)
