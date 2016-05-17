@@ -15,6 +15,7 @@ Based on Wendy Cevola’s “[list of steps for a mug that is made more than onc
     - I have seen other artists on Tiki Central use [Monster Clay](http://www.monstermakers.com/product/monster-clay-premium-grade-html), which is oil-and-wax-based. When at room temperature, it is harder than usual oil-based clays, to hold detail better. They also have a “hard” grade, and Monster Clay is sulfur-free, so you can also mold it with platinum silicone if you're making resin duplicates (for statues, pendants, etc.). [I've bought some Monster Clay to start with, but I think I got the medium hardness, which may have been a mistake, after reading more of Wendy's posts.]
     - These harder clays will likely require you to heat it, else it will be too hard to work with your hands.
     - At room temperature, the hardness means that precision tools can be used to capture smaller details. It should also stand up better to the rigors of plaster molding.
+    - Sculpt larger than you want the finished piece to be, since the cast piece will shrink while drying, again at the bisque fire, and again during the final firing with glaze. (I've seen figures from various places that put shrinkage around 10–12%. I assume this would depend on what your slip recipe is?)
 - Make the plaster mold.
     - (There is more about mold-making in Wendy's master thread.)
     - Use mold soap on the sculpt and the exposed plaster areas when pouring the next part of the mold.
@@ -43,7 +44,12 @@ Based on Wendy Cevola’s “[list of steps for a mug that is made more than onc
     - Open the mold and take out the mug.
     - If there's any slip stuck of the mold, let it dry a bit, and then you can just pop it off.
     - Let the molds dry in the sun before casting again. Depending on the size of the cast, this could be overnight, or you could be able to pull several pieces from the same mold over a single day.
-- Clean off and smooth all mold joint lines.
+- Clean the mug
+    - Cut off and smooth all mold joint lines.
+    - You may need to clean up detail on the mug if the sculpt had any undercuts or very fine detail.
+    - If there is small detail and/or pieces that require undercuts, this may be the time to add those. (See the wahine's hair flower on Wendy’s Zombie Flame mugs.)
+    - If there are any bubbles in the surface, repair with liquid slip and excess cut slip from old casts. (Keep slip cuttings in a plastic bag, to keep moist.
+    - If you need to repair or glue a detail on, cover with plastic for a few days, so that the moisture will equalize in the piece.
 - Let it dry until all the moisture is out of the clay. In the winter that can be a couple of weeks. The mug will shrink during the drying.
 - Sand and fine tune the detail on the mug. Add name and number on the bottom.
 - Use an air compressor to blow off all dust inside and out.
