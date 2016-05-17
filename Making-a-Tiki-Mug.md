@@ -1,16 +1,22 @@
-# Making a Tiki Mug
-
 My goal is to have made at least one tiki mug of my own, for Kilauea Cove, by the end of 2016. How am I going to do that? I don’t know yet! I haven't made anything with clay since I was in school, probably 25+ years ago. But I am researching and slowly procuring the tools and materials.
 
 I’m inspired by [TikiRob](http://tikirob.com) to test some small tiles or medallions first, to get my head around the process of sculpting, and to test some different glazes. Here's what I've learned so far:
 
 ## Resources
 
-Wendy Cevola’s “[list of steps for a mug that is made more than once](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38423&forum=18&vpost=585155)”:
+### Step-by-step
 
-- Design your mug. 
-- Sculpt the mug in Romo clay hardness 4. That means you have to heat it or it’s too hard to work with your hands. 
-- Make the mold. Let the mold dry out completely before use. That can take weeks unless you use a fan and have the molds raised for circulation. Or rotate the exposed sides frequently. 
+Based on Wendy Cevola’s “[list of steps for a mug that is made more than once](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38423&forum=18&vpost=585155)”, edited and annotated by me, often with Wendy's own notes, from elsewhere on TC.
+
+- Design your mug
+    - Sketch it out on paper before turning to clay
+- Sculpt the mug in a hard, oil-based clay
+    - Wendy uses [Roma Plastilina Clay No. 4](http://www.sculpturehouse.com/p-58-roma-plastilina-white-no-4-extra-hard-2-lbs.aspx), which is their extra-hard version. (It looks like they may be discontinuing this hardness?) It contains sulfur, so it may not be suitable for molding in silicone, if you use it to create things other than mugs.
+    - I have seen other artists on Tiki Central use [Monster Clay](http://www.monstermakers.com/product/monster-clay-premium-grade-html), which is oil-and-wax-based. When at room temperature, it is harder than usual oil-based clays, to hold detail better. They also have a “hard” grade, and Monster Clay is sulfur-free, so you can also mold it with platinum silicone if you're making resin duplicates (for statues, pendants, etc.). [I've bought some Monster Clay to start with, but I think I got the medium hardness, which may have been a mistake, after reading more of Wendy's posts.]
+    - These harder clays will likely require you to heat it, else it will be too hard to work with your hands.
+    - At room temperature, the hardness means that precision tools can be used to capture smaller details. It should also stand up better to the rigors of plaster molding.
+- Make the plaster mold.
+    - Let the mold dry out completely before use. That can take weeks unless you use a fan and have the molds raised for circulation. Or rotate the exposed sides frequently. 
 - Pour slip (liquid clay) into the mold and wait an hour. Turn it over and pour out the excess. 
 - Let the mold sit upside down over night. 
 - Open the mold and take out the mug. 
@@ -55,6 +61,7 @@ Questions:
 
 - [Maui Tiki Ceramics - by TikiRob](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38002&forum=18&260), a thread started in 2010, showing TikiRob’s work-in-progress
 - [“Welcome to my step by step thread of tiki art.”](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38423&forum=18&6523) by Wendy Cevola (posting under “danlovestikis” on TC), a  497-and-counting page journey of artistry. ([Tiki Roberto](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38423&forum=18&start=135) is amazing.)
+- [This page of Wendy’s thread](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?mode=viewtopic&topic=38423&forum=18&start=765), in particular, is very good with the step-by-step of casting a mug.
 - Wendy Cevola also posted a [step-by-step of making the Zombie mug](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=36468&forum=17&start=0&608) for the 2011 Sacramento Tiki Crawl
 - Look on [Tiki Central]() for tutorials from “Wendy Cevola, Bowanana and Babalu, and TikiTonie” (q.v. [New Journey into Tiki Mug](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=51083&forum=18&16)), and GROG
 
