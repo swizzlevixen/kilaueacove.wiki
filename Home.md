@@ -4,8 +4,8 @@ Documenting the decor and electronics improvements to the basement screening roo
 
 ## Tiki Nook
 
-- [Volcano Show](Volcano Show): Lights & Effects
-- [Furniture](Tiki Nook Furniture)
+- [Volcano Show](Volcano-Show): Lights & Effects
+- [Furniture](Tiki-Nook-Furniture)
 
 ## Screening Room
 
@@ -16,4 +16,4 @@ Documenting the decor and electronics improvements to the basement screening roo
 
 ## Decor
 
-- [Making a Tiki Mug](Making a Tiki Mug)
+- [Making a Tiki Mug](Making-a-Tiki-Mug)
