@@ -51,6 +51,7 @@ Based on Wendy Cevola’s “[list of steps for a mug that is made more than onc
     - If there are any bubbles in the surface, repair with liquid slip and excess cut slip from old casts. (Keep slip cuttings in a plastic bag, to keep moist.
     - If you need to repair or glue a detail on, cover with plastic for a few days, so that the moisture will equalize in the piece.
 - Let it dry until all the moisture is out of the clay. In the winter that can be a couple of weeks. The mug will shrink during the drying.
+    - If the mug develops a crack while drying, try Marx [Magic Mender](http://www.bigceramicstore.com/marx-magic-mender-for-greenware-and-slip-low-fire-4-oz-jar.html) for repairs. This can also be used for repairing air bubbles. (MadDogMike on TC recommended this.)
 - Sand and fine tune the detail on the mug. Add name and number on the bottom.
 - Use an air compressor to blow off all dust inside and out.
 - Bisque fire and let cool in kiln for 24 hours after the kiln is turned off.
