@@ -35,7 +35,7 @@ Based on Wendy Cevola’s “[list of steps for a mug that is made more than onc
 	- Pour for about 10 seconds, and then stop to check for leaks. Quickly lower each side of the mold, so that will slip will flow along the mold seams. That way, if there is a leak, you may find it before there is much more pressure from the weight of the slip in a full mold. This will also quickly coat all sides with a thin coat of slip, and  may encourage the slip along the seams to set up, preventing minor leaks.
 	- Quickly pour in the rest of the slip.
 	- Over the first 15 minutes or so, continue to top off the slips in the mold, as the water is absorbed by the plaster. (This ensures that the walls at the top of the cast will be as thick as the rest.)
-	- Wait an hour, on the first pour, for the slip to build up a wall of clay on the interior of the mold. Once you see how thick the walls come out, you can determine if you need to leave the slip in the mold for a longer or shorter time on subsequent pours. (The *Essential* book recommends only 15 minutes for a cast before pouring out excess slip. Experiment?)
+	- On the first pour, wait an hour for the slip to build up a wall of clay on the interior of the mold. Once you see how thick the walls come out, you can determine if you need to leave the slip in the mold for a longer or shorter time on subsequent pours. (The *Essential* book recommends only 15 minutes for a cast before pouring out excess slip, but Wendy has mentioned several times that she likes thick walls and heavy mugs. Experiment?)
 	- Turn the mold on its side and pour out the excess slip. If the opening is small, and the mold interior is large, you may need to pour very slowly, so as to avoid the clay filling the entire opening, which will create a vacuum seal. The vacuum will pull on the interior of the newly-deposited clay walls and deform your cast. This is what Wendy refers to as the “glug-glug effect.” A pump (Wendy uses a gasoline siphon) can remove the bulk of the slip, and avoid this problem.
 	- Let the mold sit upside down overnight, to completely drain.
 - Remove the mug from the mold
@@ -51,7 +51,7 @@ Based on Wendy Cevola’s “[list of steps for a mug that is made more than onc
 	- If there are any bubbles in the surface, repair with liquid slip and excess cut slip from old casts. (Keep slip cuttings in a plastic bag, to keep moist.
 	- If you need to repair or glue a detail on, cover with plastic for a few days, so that the moisture will equalize in the piece.
 - Let it dry until all the moisture is out of the clay. In the winter that can be a couple of weeks. The mug will shrink during the drying.
-	- If the mug develops a crack while drying, try Marx [Magic Mender](#)(http://www.bigceramicstore.com/marx-magic-mender-for-greenware-and-slip-low-fire-4-oz-jar.html) for repairs. This can also be used for repairing air bubbles. (MadDogMike on TC recommended this.)
+	- If the mug develops a crack while drying, try Marx [Magic Mender](http://www.bigceramicstore.com/marx-magic-mender-for-greenware-and-slip-low-fire-4-oz-jar.html) for repairs. This can also be used for repairing air bubbles. (MadDogMike on TC recommended this.)
 	- Sand and fine tune the detail on the mug. Add name and number on the bottom.
 	- Use an air compressor to blow off all dust inside and out.
 - Bisque fire and let cool in kiln for 24 hours after the kiln is turned off.
@@ -77,11 +77,11 @@ Questions to research:
 
 ### Mold-making and Casting
 
-- [The Essential Guide to Mold Making & Slip Casting](#)(http://larkcrafts.com/bookstore/?isbn=9781600590771) (A Lark Ceramics Book) by by Andrew Martin. As of this writing (2016-05-15), seems like it may be temporarily out of print, but I was able to borrow it from my library. (Check your library on [WorldCat](#)(http://www.worldcat.org/oclc/71223203).) Many people reference this book as the “bible” on slip casting, but while it contains a lot of useful information, it's arranged rather haphazardly, and has this attitude about “real art” that may be off-putting. Also, sections of the book are rather may be a bit confusing if you haven’t worked with clay before, since the author uses jargon without explaining it.
+- [The Essential Guide to Mold Making & Slip Casting](http://larkcrafts.com/bookstore/?isbn=9781600590771) (A Lark Ceramics Book) by by Andrew Martin. As of this writing (2016-05-15), seems like it may be temporarily out of print, but I was able to borrow it from my library. (Check your library on [WorldCat](http://www.worldcat.org/oclc/71223203).) Many people reference this book as the “bible” on slip casting, but while it contains a lot of useful information, it's arranged rather haphazardly, and has this attitude about “real art” that may be off-putting. Also, sections of the book are rather may be a bit confusing if you haven’t worked with clay before, since the author uses jargon without explaining it.
 
 ### Glaze
 
-- [Creating semi-transparent glaze that pools/darkens crevices in sculpt](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=45152&forum=18&9)
+- [Creating semi-transparent glaze that pools/darkens crevices in sculpt](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=45152&forum=18&9)
 - Wendy Cevola recommends testing small tiles with fork-marks to simulate how glaze will pool in the detail crevices on a real sculpt. She also punches holes in the tiles so that they can hang on pegboard for display.
 
 Questions:
@@ -90,17 +90,17 @@ Questions:
 
 ### Artists
 
-- [Maui Tiki Ceramics - by TikiRob](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38002&forum=18&260), a thread started in 2010, showing TikiRob’s work-in-progress
-- [“Welcome to my step by step thread of tiki art.”](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38423&forum=18&6523) by Wendy Cevola (posting under “danlovestikis” on TC), a  497-and-counting page journey of artistry. ([Tiki Roberto](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38423&forum=18&start=135) is amazing.)
-- [This page of Wendy’s thread](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?mode=viewtopic&topic=38423&forum=18&start=765), in particular, is very good with the step-by-step of casting a mug.
-- Wendy Cevola also posted a [step-by-step of making the Zombie mug](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=36468&forum=17&start=0&608) for the 2011 Sacramento Tiki Crawl
-- Look on [Tiki Central](#)() for tutorials from “Wendy Cevola, Bowanana and Babalu, and TikiTonie” (q.v. [New Journey into Tiki Mug](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=51083&forum=18&16)), and GROG
+- [Maui Tiki Ceramics - by TikiRob](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38002&forum=18&260), a thread started in 2010, showing TikiRob’s work-in-progress
+- [“Welcome to my step by step thread of tiki art.”](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=38423&forum=18&6523) by Wendy Cevola (posting under “danlovestikis” on TC), a  497-and-counting page journey of artistry.
+- [This page of Wendy’s thread](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?mode=viewtopic&topic=38423&forum=18&start=765), in particular, is very good with the step-by-step of casting a mug.
+- Wendy Cevola also posted a [step-by-step of making her Zombie mug](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=36468&forum=17&start=0&608) for the 2011 Sacramento Tiki Crawl
+- TODO: Look on [Tiki Central](http://www.tikiroom.com/tikicentral/bb/) for more tutorials from “Wendy Cevola, Bowanana and Babalu, and TikiTonie” (q.v. [New Journey into Tiki Mug](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=51083&forum=18&16)), and GROG
 
 ## Other Art
 
-- [Outdoor volcano with real fire](#)(http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=24403&forum=18&26) by Choptop
+- [Outdoor volcano with real fire](http://www.tikiroom.com/tikicentral/bb/viewtopic.php?topic=24403&forum=18&26) by Choptop
 
-[^1]:	It looks like they may be discontinuing this hardness? The white version of the clay is on clearance at the manufacturer's site.
+[^1]:	As of 2016-05-17, it looks like they may be discontinuing this hardness? The white version of the clay is on clearance at the manufacturer's site.
 
 [^2]:	I've bought some Monster Clay to start with, but I got the medium hardness, which may have been a mistake, after reading more of Wendy's posts.
 
