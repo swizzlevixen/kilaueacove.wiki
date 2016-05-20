@@ -1,5 +1,7 @@
 This is all very much a WIP. I need to go back and document stuff I've already done.
 
+- 2016-05-11 [Technical demonstration video](https://www.youtube.com/watch?v=hb41LqBdPMw)
+
 ## Parts
 
 - [Raspberry Pi 3 Model B V1.2](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) (Originally [Raspberry Pi 2 Model B V1.1](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/), but upgraded on 2016-05-10, to see if it improves my animation frame rates.)
