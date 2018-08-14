@@ -76,3 +76,42 @@ This is all very much a WIP. I need to go back and document stuff I've already d
 
 - 2016-03-06 - Distributing power along one side of the nook shelves, so that we get better voltage and truer colors to more pixels
     - I don't really think this is working. According to [Adafruit "Powering NeoPixels"](https://learn.adafruit.com/adafruit-neopixel-uberguide/power), I need 60 / pixel for max brightness on 294 pixels, which is ~18A. My current power supply is only 10A -- fine for most color work, but for bright white, it's not gonna work. (HAHAHA and my mains circuit is only 15A, so obviously this will work perfectly.)
+
+# 2018 Changes
+
+Upgrading to use [`python-osc`](https://github.com/attwad/python-osc) for communication between TouchOSC on an iOS device, a Mac mini, and the Raspberry Pi, which means I have to use Python 3.4 or later.
+
+## Boot launch controller script
+
+That also means I need to run the script with `python3` at boot, instead of `python`, so I need to change the service that launches the script on boot.
+
+Only, I forgot how I set it up in the first place! [See here for the detective work.](https://raspberrypi.stackexchange.com/q/88107/42282)
+
+To change it, edit the current `crontab` (don't forget to use `sudo`!):
+
+```
+$ sudo crontab -e
+
+# everything in the above file
+# ...
+@reboot sudo python /home/pi/tikinook/nook_controller.py
+```
+
+That line should now be:
+
+```
+@reboot sudo python3 /home/pi/tikinook/nook_controller.py &
+```
+
+> 2018-08-14 pm, I've commented it out, for now, so I can develop the new scripts without having to kill the boot-launched one.
+
+## Python upgrade
+
+```
+$ python3 --version
+Python 3.4.2
+```
+
+If I'm going to use Python 3, let's upgrade to the latest, so I don't have to do this again soon.
+
+> TODO: instructions for upgrading to Python 3.7
