@@ -113,6 +113,28 @@ $ python3 --version
 Python 3.4.2
 ```
 
-If I'm going to use Python 3, let's upgrade to the latest, so I don't have to do this again soon.
+If I'm going to use Python 3, let's upgrade to the latest 3.7.0 (as of 2018-08-14), so I don't have to do this again soon.
 
-> TODO: instructions for upgrading to Python 3.7
+I'm trying `apt-get`. If that fails, there are [these instructions](https://liftcodeplay.com/2017/06/30/how-to-install-python-3-6-on-raspbian-linux-for-raspberry-pi/)to build from source.
+
+```
+$ sudo apt-get update
+$ sudo apt-get upgrade python3.7
+```
+
+## Upgrade numpy
+
+> TODO:
+
+## Install OSC
+
+```
+$ sudo pip3 install python-osc
+```
+
+## Upgrade ws2801 code
+
+I updated the paleopixels.py script, and it works, but the colors are all screwed up. I think in set_pixel_color_rgb() the char() stuff I added is not working on python3, and I need to return to the basics. It looks like [Adafruit's ws2801 code](https://github.com/adafruit/Adafruit_Python_WS2801) has been updated for python3, so let's try getting that to work:
+
+> TODO: download [WS2801.py](https://github.com/adafruit/Adafruit_Python_WS2801/blob/master/Adafruit_WS2801/WS2801.py) and test it. Once it's working, update `paleopixel.py` to match.
+
