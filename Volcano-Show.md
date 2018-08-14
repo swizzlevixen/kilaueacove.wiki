@@ -92,18 +92,19 @@ To change it, edit the current `crontab` (don't forget to use `sudo`!):
 ```
 $ sudo crontab -e
 
-# everything in the above file
+# Default crontab file contents, all commented out
 # ...
+# Then at the end:
 @reboot sudo python /home/pi/tikinook/nook_controller.py
 ```
 
-That line should now be:
+That last line should now be:
 
 ```
 @reboot sudo python3 /home/pi/tikinook/nook_controller.py &
 ```
 
-> 2018-08-14 pm, I've commented it out, for now, so I can develop the new scripts without having to kill the boot-launched one.
+> 2018-08-14 pm, I've commented it out for now, so I can develop the new scripts without having to kill the boot-launched one.
 
 ## Python upgrade
 
