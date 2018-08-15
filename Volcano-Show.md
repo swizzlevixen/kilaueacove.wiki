@@ -135,6 +135,21 @@ $ sudo apt-get install build-essential checkinstall
 $ sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev
 ```
 
+Python installation with this failed. Another guide says that a missing `libffi-dev` may be the culprit. It also says to install all of these:
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get dist-upgrade
+sudo apt-get install build-essential python-dev python-setuptools python-pip python-smbus
+sudo apt-get install libncursesw5-dev libgdbm-dev libc6-dev
+sudo apt-get install zlib1g-dev libsqlite3-dev tk-dev
+sudo apt-get install libssl-dev openssl
+sudo apt-get install libffi-dev
+```
+
+> FIXME: Trying again with this new method.
+
 Download and extract Python 3.7.0:
 
 ```
@@ -168,4 +183,3 @@ $ sudo pip3 install python-osc
 I updated the paleopixels.py script, and it works, but the colors are all screwed up. I think in set_pixel_color_rgb() the char() stuff I added is not working on python3, and I need to return to the basics. It looks like [Adafruit's ws2801 code](https://github.com/adafruit/Adafruit_Python_WS2801) has been updated for python3, so let's try getting that to work:
 
 > TODO: download [WS2801.py](https://github.com/adafruit/Adafruit_Python_WS2801/blob/master/Adafruit_WS2801/WS2801.py) and test it. Once it's working, update `paleopixel.py` to match.
-
