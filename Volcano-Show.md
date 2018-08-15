@@ -106,6 +106,16 @@ That last line should now be:
 
 > 2018-08-14 pm, I've commented it out for now, so I can develop the new scripts without having to kill the boot-launched one.
 
+## Update firmware
+
+Just to make sure everything is updated before we install the new Python, run:
+
+```
+$ sudo rpi-update
+```
+
+Before this update, I had a `State: degraded` in the `systemctl status` results. I ran `systemctl --failed` to see what was failing, and it was `hciuart.service`, something to do with the Bluetooth radio. After running `rpi-update`, the `degraded` status resolved itself.
+
 ## Python upgrade
 
 ```
@@ -115,11 +125,32 @@ Python 3.4.2
 
 If I'm going to use Python 3, let's upgrade to the latest 3.7.0 (as of 2018-08-14), so I don't have to do this again soon.
 
-I'm trying `apt-get`. If that fails, there are [these instructions](https://liftcodeplay.com/2017/06/30/how-to-install-python-3-6-on-raspbian-linux-for-raspberry-pi/)to build from source.
+I'm installing with [these instructions](https://liftcodeplay.com/2017/06/30/how-to-install-python-3-6-on-raspbian-linux-for-raspberry-pi/) to build from source, but updating for Python 3.7.
+
+Install the pre-requisites:
 
 ```
 $ sudo apt-get update
-$ sudo apt-get upgrade python3.7
+$ sudo apt-get install build-essential checkinstall
+$ sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev
+```
+
+Download and extract Python 3.7.0:
+
+```
+$ cd /usr/src
+$ sudo wget https://www.python.org/ftp/python/3.7.0/Python-3.7.0.tgz
+$ sudo sudo tar xzf Python-3.7.0.tgz
+```
+
+Compile Python. `configure` will take a while. `make` will take a *long* while. Go have dinner.
+
+```
+$ cd Python-3.7.0
+$ sudo -s
+# bash configure
+# make altinstall
+# exit
 ```
 
 ## Upgrade numpy
