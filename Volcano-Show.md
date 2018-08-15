@@ -148,7 +148,7 @@ sudo apt-get install libssl-dev openssl
 sudo apt-get install libffi-dev
 ```
 
-> FIXME: Trying again with this new method.
+> This worked. But I did it after installing the above, so I'm not sure if it's 100% on its own.
 
 Download and extract Python 3.7.0:
 
@@ -167,6 +167,16 @@ $ sudo -s
 # make altinstall
 # exit
 ```
+
+## Make Python 3.7 the default
+
+```
+sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.4 1
+sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.7 2
+sudo update-alternatives --config python
+```
+
+Set python3.7 as default. You can run `python3 --version` to check.
 
 ## Upgrade numpy
 
