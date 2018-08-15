@@ -178,9 +178,15 @@ sudo update-alternatives --config python
 
 Set python3.7 as default. You can run `python3 --version` to check.
 
+> FIXME: This still isn't working because it's not building with SSL for some reason, so I can't install other packages. See [this question on Raspberry Pi Stack Exchange](https://raspberrypi.stackexchange.com/questions/88150/how-to-install-python-3-7-with-ssl).
+
 ## Upgrade numpy
 
-> TODO:
+It didn't want to uninstall the system-supplied `numpy`, so I had to do it this way:
+
+```
+pip3 install --ignore-installed numpy
+```
 
 ## Install OSC
 
