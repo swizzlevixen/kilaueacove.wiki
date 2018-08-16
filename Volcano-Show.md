@@ -180,6 +180,100 @@ Set python3.7 as default. You can run `python3 --version` to check.
 
 > FIXME: This still isn't working because it's not building with SSL for some reason, so I can't install other packages. See [this question on Raspberry Pi Stack Exchange](https://raspberrypi.stackexchange.com/questions/88150/how-to-install-python-3-7-with-ssl).
 
+### Upgrade the OS
+
+Since the Python installation continued to not work, I decided to upgrade the OS, with [these instructions](http://baddotrobot.com/blog/2017/10/26/upgrade-raspian-jessie-to-stretch/) to upgrade from Jessie to Stretch. Quoted below:
+
+#### Prepare
+
+Get up to date.
+
+```
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get dist-upgrade
+```
+
+Verify nothing is wrong. Verify no errors are reported after each command. Fix as required (you’re on your own here!).
+
+```
+$ dpkg -C
+$ apt-mark showhold
+```
+
+Optionally upgrade the firmware.
+
+```
+$ sudo rpi-update
+```
+
+#### Prepare apt-get
+
+Update the sources to `apt-get`. This replaces “jessie” with “stretch” in the repository locations giving `apt-get` access to the new version’s binaries.
+
+$ sudo sed -i 's/jessie/stretch/g' /etc/apt/sources.list    
+$ sudo sed -i 's/jessie/stretch/g' /etc/apt/sources.list.d/raspi.list    
+
+Verify this caught them all. Run the following, expecting no output. If the command returns anything having previously run the `sed` commands above, it means more files may need tweaking. Run the `sed` command for each.
+
+```
+$ grep -lnr jessie /etc/apt    
+```
+
+Speed up subsequent steps by removing the list change package.
+
+```
+$ sudo apt-get remove apt-listchanges
+```
+
+#### Do the Upgrade
+
+$ sudo apt-get update && sudo apt-get upgrade -y
+$ sudo apt-get dist-upgrade -y
+Cleanup old outdated packages.
+
+```
+$ sudo apt-get autoremove -y && sudo apt-get autoclean
+```
+
+Verify with `cat /etc/os-release`.
+
+#### Update Firmware
+
+You’ve come this far, might as well get the latest firmware.
+
+```
+$ sudo rpi-update    
+```
+
+### Try Upgrading Python Again
+
+I was then looking at [these instructions to compile Python 3.7 on the Raspberry Pi](https://www.scivision.co/compile-install-python-beta-raspberry-pi/), and it said to install these prerequisites:
+
+```
+apt install libffi-dev libbz2-dev liblzma-dev libsqlite3-dev libncurses5-dev libgdbm-dev zlib1g-dev libreadline-dev libssl-dev tk-dev build-essential libncursesw5-dev libc6-dev openssl git
+```
+
+> TODO: Are these different from the above prerequisites?
+
+I did that and then re-ran configure and make in the Python instructions above, and it worked!
+
+### Fixing pip
+
+I then had this error when using `pip install [something]`:
+
+```
+subprocess.CalledProcessError: Command 'lsb_release -a' returned non-zero exit status 1.
+```
+
+And then after digging and trying a few things [this advice](https://github.com/pypa/pip/issues/4924#issuecomment-403288442) seemed to work, much like an appendectomy:
+
+```
+sudo rm /usr/bin/lsb_release
+```
+
+Hope I didn't need it!
+
 ## Upgrade numpy
 
 It didn't want to uninstall the system-supplied `numpy`, so I had to do it this way:
