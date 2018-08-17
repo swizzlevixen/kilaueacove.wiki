@@ -290,6 +290,18 @@ pip3 install --ignore-installed numpy
 $ sudo pip3 install python-osc
 ```
 
+## Other packages
+
+Seems that the `RPi.GPIO` package wasn't in Python 3, as well as a few other things:
+
+```
+$ sudo pip3 install RPi.GPIO
+$ sudo pip3 install rpi_ws281x
+$ sudo pip3 install opencv-python
+```
+
+This doesn't work on 3.7! Need 3.5. Dammit. Shit. Shit. Fuck.
+
 ## Upgrade ws2801 code
 
 I updated the paleopixels.py script, and it works, but the colors are all screwed up. I think in set_pixel_color_rgb() the char() stuff I added is not working on python3, and I need to return to the basics. It looks like [Adafruit's ws2801 code](https://github.com/adafruit/Adafruit_Python_WS2801) has been updated for python3, so let's try getting that to work:
