@@ -178,7 +178,7 @@ sudo update-alternatives --config python
 
 Set python3.7 as default. You can run `python3 --version` to check.
 
-> FIXME: This still isn't working because it's not building with SSL for some reason, so I can't install other packages. See [this question on Raspberry Pi Stack Exchange](https://raspberrypi.stackexchange.com/questions/88150/how-to-install-python-3-7-with-ssl).
+> FIXME: This still isn't working because it's [not building with SSL for some reason](https://bugs.python.org/issue34028), so I can't install other packages. See [this question on Raspberry Pi Stack Exchange](https://raspberrypi.stackexchange.com/questions/88150/how-to-install-python-3-7-with-ssl).
 
 ### Upgrade the OS
 
