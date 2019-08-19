@@ -9,6 +9,7 @@ Currently this is a separate audio system with an old iPod providing playback an
 ### TODO
 
 - [ ] Combine stairwell audio with master audio system
+- [ ] Add multiple speakers for surround effect
 - [ ] Create thunderstorm audio for stairwell when volcano erupts
 
 ## Water Caustics Projection
